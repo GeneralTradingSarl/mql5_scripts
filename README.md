@@ -1,18 +1,10 @@
 # 🚀 MQL5 Scripts Collection (MetaTrader 5)
 
-Welcome to our open-source collection of MQL5 scripts for MetaTrader 5! Here you will find a variety of scripts to automate and enhance your trading.
+A curated archive of open-source MQL5 scripts for MetaTrader 5, kept as a free reference. The scripts are third-party work by their original authors.
 
-If you find this project useful, please consider starring ⭐, sharing, or donating to support further development!
-
----
-
-## Support & Contributions
-
-
-
+If you find this archive useful, a star helps others find it.
 
 ---
-*Note: This is a TRON network (TRC20) address only.*
 
 ## Need something custom?
 
